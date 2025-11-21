@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf6e3;
+    color: #4b2e2e;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+    color: #b34700;
+}
+.crossword-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+table {
+    border-collapse: collapse;
+    background-color: #fff8f0;
+}
+td {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #d4a373;
+    text-align: center;
+    font-size: 18px;
+    position: relative;
+}
+td input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    text-align: center;
+    font-size: 18px;
+    background-color: transparent;
+}
+.check-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #b34700;
+    color: #fff;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
